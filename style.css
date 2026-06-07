@@ -1,0 +1,9 @@
+.box{
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+}
+.container{
+    height: 100vh;
+    background-color: pink;
+}
